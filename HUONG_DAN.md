@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.10. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.11. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -92,7 +92,9 @@ Viết theo bản 1.0.10. [Tải app bản mới nhất](https://github.com/nhat
 <p>Có dự án thì app tự chụp các comment ghi trong doc. Muốn chụp doc khác thì dán link vào khung bên phải.</p>
 <img alt="Màn chụp comment, một comment không tìm thấy và các ảnh đã chụp" src="huong-dan/cmt.png">
 <ul>
-<li><b>Không thấy comment:</b> chữ trong doc khác chữ trên YouTube, hoặc comment đã bị xóa. Bấm <b>Mở video</b> để xem chữ đúng, sửa vào ô rồi bấm <b>Tìm lại</b>.</li>
+<li><b>App tìm thế nào:</b> tìm theo thứ tự YouTube đưa ra, rồi mở các câu trả lời, rồi xếp Mới nhất tìm thêm lượt nữa. Video đông bình luận có thể mất vài phút, bấm <b>Dừng</b> lúc nào cũng được.</li>
+<li><b>Vẫn không thấy comment:</b> bấm <b>Mở video</b>, tìm comment đó, bấm vào <b>giờ đăng</b> của nó (ví dụ 2 tháng trước) rồi copy link trên thanh địa chỉ. Dán link vào ô, bấm <b>Tìm lại</b>, app chụp thẳng comment đó. Sửa chữ trong ô cho khớp rồi tìm lại cũng được.</li>
+<li><b>Dán link mà vẫn báo không thấy:</b> comment đã bị xóa hoặc bị ẩn. Bấm <b>Bỏ qua</b>.</li>
 <li><b>Cỡ ảnh và viền:</b> hình mẫu nhỏ cho thấy viền dày hay mỏng. Đổi xong phải bấm <b>Chụp lại từ đầu</b> thì ảnh cũ mới đổi theo.</li>
 <li><b>Đưa ảnh vào Premiere:</b> lúc bấm Gửi sang Premiere, mọi ảnh trong thư mục comment tự đi kèm, gồm cả ảnh bạn tự chụp bù. Chụp xong sau khi đã dựng thì bấm <b>Đưa ảnh vào Premiere</b> ngay trong màn này.</li>
 </ul>
