@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.11. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.12. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -148,6 +148,7 @@ Viết theo bản 1.0.11. [Tải app bản mới nhất](https://github.com/nhat
 <li>Kéo file đã render vào, hoặc bấm <b>Chọn file</b>. Thêm nhiều file cùng lúc được.</li>
 <li>Đang mở Premiere thì chọn <b>Nhẹ máy</b>, không thì chọn <b>Nhanh</b>.</li>
 <li>Bấm <b>Bắt đầu làm</b>. File <code>.srt</code> nằm ở thư mục ghi trong ô Lưu vào.</li>
+<li>Cứ làm việc khác. Xong thì góc màn hình hiện thông báo: bấm vào để mở app, hoặc bấm <b>Mở thư mục</b> để lấy file.</li>
 </ol>
 <img alt="Màn làm phụ đề với một file đang chờ" src="huong-dan/sub.png">
 <p>Máy có card NVIDIA thì chạy nhanh. Không có thì vẫn làm được nhưng chậm hơn nhiều. Làm xong nên xem lại tên người và chỗ nói lầm bầm.</p>
@@ -159,6 +160,7 @@ Viết theo bản 1.0.11. [Tải app bản mới nhất](https://github.com/nhat
 <tr><td>Tải video bị lỗi</td><td>Vào Cài đặt, bấm <b>Cập nhật</b> ở mục Bộ tải yt-dlp rồi thử lại. Nếu báo YouTube đòi đăng nhập thì làm theo mục <a href="#yt">Đăng nhập YouTube</a>.</td></tr>
 <tr><td>Không thấy STRONGER EDIT trong menu Extensions</td><td>Tắt hẳn Premiere rồi mở lại. Vẫn không thấy thì vào Cắt Premiere, bấm <b>Cài lại</b>.</td></tr>
 <tr><td>Nút Gửi sang Premiere bị mờ</td><td>Trong Premiere phải đang mở project và mở bảng STRONGER EDIT.</td></tr>
+<tr><td>Làm phụ đề xong mà không thấy thông báo</td><td>Tắt chế độ <b>Do not disturb</b> của Windows. Rồi vào Settings > System > Notifications, bật STRONGER EDIT.</td></tr>
 <tr><td>Số câu và số voice lệch nhau</td><td>Mở mục <b>Câu nào có voice</b> trong bảng ở Premiere, xem lại các câu bị gạch ngang. Xem thêm phần <a href="#voice">Voice và file kịch bản</a>.</td></tr>
 <tr><td>Báo project không nằm trong thư mục ngày</td><td>Mở đúng project của ngày. Nếu đúng là project đó nhưng lưu ở chỗ khác thì bấm <b>Đúng project này, vẫn gửi</b>.</td></tr>
 <tr><td>Báo sequence không thuộc project</td><td>Đang mở nhiều project cùng lúc. Đóng bớt, chỉ để project cần dựng.</td></tr>
