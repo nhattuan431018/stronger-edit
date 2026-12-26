@@ -2,19 +2,18 @@
 
 App Windows gồm bốn việc: tải video, chụp comment khán giả, cắt trong Premiere và làm phụ đề.
 
-## Phiên bản mới nhất: 1.0.10 (26/12/2026)
+## Phiên bản mới nhất: 1.0.11 (26/12/2026)
 
-**[Tải STRONGER EDIT 1.0.10 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
+**[Tải STRONGER EDIT 1.0.11 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
 
 **[Đọc hướng dẫn sử dụng](HUONG_DAN.md)**
 
 Có gì mới:
 
-- **Nút quay lại ở mọi màn.** Bấm là về đúng chức năng và đúng chỗ đang xem trước đó. Nút lùi trên chuột cũng dùng được.
-- **Màn Cài đặt, mục Dữ liệu app cần làm lại.** Cài, tạm dừng, tải tiếp từng phần ngay tại chỗ, có thanh tiến độ và phần trăm.
-- **Bấm nút nào cũng có phản hồi.** Bấm Kiểm tra lại thì app báo đã đủ hay còn thiếu phần nào.
-- **Tải cùng lúc được tới 6 video** (trước tối đa 3). Tải nhiều dễ bị YouTube chặn hơn, bị chặn thì hạ xuống 2 hoặc 3.
-- **Thông báo không còn che nút** ở góc dưới màn hình.
+- **Chụp comment tìm kỹ hơn.** Không thấy theo thứ tự YouTube đưa ra thì app mở các câu trả lời để tìm, rồi xếp Mới nhất tìm thêm một lượt. Video đông bình luận có thể mất vài phút, bấm Dừng lúc nào cũng được.
+- **Dán link comment để chụp thẳng.** Trên YouTube, bấm vào giờ đăng của comment rồi copy link trên thanh địa chỉ. Dán vào ô ở bảng Không thấy comment, bấm Tìm lại.
+- **Doc chép sai đầu câu vẫn nhận ra.** Với comment dài, app so cả đoạn giữa và đoạn cuối.
+- **Dán nhầm link thì app báo ngay**, ví dụ link của video khác hoặc link không phải comment.
 
 [Xem thay đổi của mọi phiên bản](https://github.com/nhattuan431018/stronger-edit/releases)
 
