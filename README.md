@@ -2,18 +2,18 @@
 
 App Windows gồm bốn việc: tải video, chụp comment khán giả, cắt trong Premiere và làm phụ đề.
 
-## Phiên bản mới nhất: 1.0.11 (26/12/2026)
+## Phiên bản mới nhất: 1.0.12 (26/12/2026)
 
-**[Tải STRONGER EDIT 1.0.11 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
+**[Tải STRONGER EDIT 1.0.12 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
 
 **[Đọc hướng dẫn sử dụng](HUONG_DAN.md)**
 
 Có gì mới:
 
-- **Chụp comment tìm kỹ hơn.** Không thấy theo thứ tự YouTube đưa ra thì app mở các câu trả lời để tìm, rồi xếp Mới nhất tìm thêm một lượt. Video đông bình luận có thể mất vài phút, bấm Dừng lúc nào cũng được.
-- **Dán link comment để chụp thẳng.** Trên YouTube, bấm vào giờ đăng của comment rồi copy link trên thanh địa chỉ. Dán vào ô ở bảng Không thấy comment, bấm Tìm lại.
-- **Doc chép sai đầu câu vẫn nhận ra.** Với comment dài, app so cả đoạn giữa và đoạn cuối.
-- **Dán nhầm link thì app báo ngay**, ví dụ link của video khác hoặc link không phải comment.
+- **Làm phụ đề xong thì góc màn hình hiện thông báo**, ghi tên file, số câu và thời gian làm. Làm nhiều file thì xong hết mới báo một lần.
+- **Bấm vào thông báo** để mở app đúng màn Phụ đề, hoặc bấm **Mở thư mục** để lấy file .srt.
+- **File bị lỗi cũng có thông báo**, ghi rõ file nào.
+- Không thấy thông báo thì tắt chế độ Do not disturb của Windows, rồi vào Settings > System > Notifications bật STRONGER EDIT.
 
 [Xem thay đổi của mọi phiên bản](https://github.com/nhattuan431018/stronger-edit/releases)
 
