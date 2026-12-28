@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.13. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.14. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -152,6 +152,12 @@ Viết theo bản 1.0.13. [Tải app bản mới nhất](https://github.com/nhat
 </ol>
 <img alt="Màn làm phụ đề với một file đang chờ" src="huong-dan/sub.png">
 <p>Máy có card NVIDIA thì chạy nhanh. Không có thì vẫn làm được nhưng chậm hơn nhiều. Video hơn một tiếng rưỡi mất khoảng 10 đến 12 phút với card NVIDIA RTX 3060.</p>
+<h3>Máy lag thì tạm ngưng</h3>
+<p>Đang làm phụ đề mà cần edit cho mượt thì bấm <b>Tạm ngưng</b>. Lúc nào rảnh bấm <b>Làm tiếp</b>, app chạy tiếp đúng chỗ đang dở.</p>
+<ul>
+<li>Đừng đóng app khi đang ngưng, đóng là phải làm lại file đó từ đầu.</li>
+<li>Lúc ngưng app vẫn giữ khoảng 3 GB bộ nhớ card đồ họa. Card ít bộ nhớ mà Premiere vẫn nặng thì bấm <b>Dừng</b>, sau đó làm lại từ đầu.</li>
+</ul>
 <h3>Đối chiếu với phụ đề YouTube</h3>
 <p>Mở dự án của ngày là app tự lấy phụ đề YouTube của các video nguồn trong doc và lưu trên máy. Lúc làm phụ đề, app dùng nó để tìm câu bị sót. Vì vậy nên mở đúng dự án của ngày trước khi làm phụ đề. Không có dự án nào thì vẫn làm được, chỉ là không có phần đối chiếu.</p>
 <h3>File nghe lại</h3>
