@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.12. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.13. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -151,7 +151,11 @@ Viết theo bản 1.0.12. [Tải app bản mới nhất](https://github.com/nhat
 <li>Cứ làm việc khác. Xong thì góc màn hình hiện thông báo: bấm vào để mở app, hoặc bấm <b>Mở thư mục</b> để lấy file.</li>
 </ol>
 <img alt="Màn làm phụ đề với một file đang chờ" src="huong-dan/sub.png">
-<p>Máy có card NVIDIA thì chạy nhanh. Không có thì vẫn làm được nhưng chậm hơn nhiều. Làm xong nên xem lại tên người và chỗ nói lầm bầm.</p>
+<p>Máy có card NVIDIA thì chạy nhanh. Không có thì vẫn làm được nhưng chậm hơn nhiều. Video hơn một tiếng rưỡi mất khoảng 10 đến 12 phút với card NVIDIA RTX 3060.</p>
+<h3>Đối chiếu với phụ đề YouTube</h3>
+<p>Mở dự án của ngày là app tự lấy phụ đề YouTube của các video nguồn trong doc và lưu trên máy. Lúc làm phụ đề, app dùng nó để tìm câu bị sót. Vì vậy nên mở đúng dự án của ngày trước khi làm phụ đề. Không có dự án nào thì vẫn làm được, chỉ là không có phần đối chiếu.</p>
+<h3>File nghe lại</h3>
+<p>Có chỗ máy chưa chắc thì cạnh file <code>.srt</code> có thêm file <code>nghe lại.txt</code>, ghi phút giây từng chỗ. Mở ra, nghe lại đúng những chỗ đó rồi sửa. Cũng nên xem lại tên người và chỗ nói lầm bầm.</p>
 
 <h2 id="loi">Lỗi hay gặp</h2>
 <table>
