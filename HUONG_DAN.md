@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.14. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.15. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -90,6 +90,7 @@ Viết theo bản 1.0.14. [Tải app bản mới nhất](https://github.com/nhat
 
 <h2 id="cmt">Chụp comment</h2>
 <p>Có dự án thì app tự chụp các comment ghi trong doc. Muốn chụp doc khác thì dán link vào khung bên phải.</p>
+<p>Trong bảng của doc, ô bên trái ghi <b>CMT khán giả</b>, <b>CMT khán giả + Cảm nhận cá nhân</b> hay <b>Bình luận của khán giả</b> đều được. Dòng đầu là câu dẫn nên app bỏ qua. Ô có thêm phần cảm nhận thì để mỗi comment trong ngoặc kép, app không chụp nhầm câu cảm nhận ở cuối.</p>
 <img alt="Màn chụp comment, một comment không tìm thấy và các ảnh đã chụp" src="huong-dan/cmt.png">
 <ul>
 <li><b>App tìm thế nào:</b> tìm theo thứ tự YouTube đưa ra, rồi mở các câu trả lời, rồi xếp Mới nhất tìm thêm lượt nữa. Video đông bình luận có thể mất vài phút, bấm <b>Dừng</b> lúc nào cũng được.</li>
@@ -136,6 +137,7 @@ Viết theo bản 1.0.14. [Tải app bản mới nhất](https://github.com/nhat
 <li>Mở sequence cần dựng, để trống phần voice và video. Đóng các project khác.</li>
 <li>Trong app bấm <b>Gửi sang Premiere</b>. Voice, video và ảnh comment tự được import, ảnh nằm trong bin <code>cmt</code>. File đã có thì không import lại.</li>
 <li>Sang Premiere xem bảng: thứ tự voice, mốc video, bài nhạc. Sửa được ngay trong bảng.</li>
+<li>Dòng đỏ là dòng có lỗi. Mốc viết sai thì gõ lại ngay trong ô, không cần dòng đó thì bấm <b>✕</b>. Bấm nhầm thì bấm <b>Hoàn tác</b>.</li>
 <li>Hết dòng đỏ thì bấm <b>Dựng lên timeline</b>. Đừng bấm gì trong Premiere cho tới khi báo xong.</li>
 </ol>
 <img alt="Màn cắt Premiere khi đã đủ voice và video" src="huong-dan/cat.png">
