@@ -1,12 +1,11 @@
 {
     "moi":  [
-                "**Đọc comment trong doc.** Nhận cả ô ghi “CMT khán giả + Cảm nhận cá nhân”, “Bình luận của khán giả”, “CMT”. Câu dẫn đầu và câu cảm nhận cuối không bị chụp nhầm.",
-                "**Bảng cắt trong Premiere.** Mốc viết sai hiện thành dòng đỏ, gõ lại ngay trong ô hoặc bấm ✕ để bỏ. Hết dòng đỏ là nút Dựng lên timeline sáng lại.",
-                "**Thừa câu so với số voice.** Bấm ✕ ở câu không có voice, app tự đánh số lại các câu sau.",
-                "**Ghi chú trong ngoặc.** Câu tiếng Anh có ghi chú tiếng Việt trong ngoặc thì chỉ bỏ ghi chú, vẫn giữ câu.",
-                "**Sau khi cập nhật:** vào Cắt Premiere bấm Cài lại, tắt hẳn Premiere rồi mở lại. Dự án đang mở thì bấm Đọc lại doc."
+                "**Dấu nháy trong phụ đề.** Mọi dấu nháy thẳng giờ là dấu cong (That’s, don’t, we’re), đổi preset trong Premiere vẫn đúng dấu.",
+                "**Chữ I.** Chữ I đứng riêng luôn viết hoa, gồm cả I’m, I’ll, I’ve, I’d.",
+                "**Từ bị tách đôi.** ma’am, y’all, o’clock giờ liền một từ, không bị cắt sang hai dòng phụ đề.",
+                "File phụ đề đã làm từ bản cũ giữ nguyên, muốn có dấu mới thì làm lại."
             ],
-    "ngay":  "2026-12-28",
-    "version":  "1.0.15",
-    "co":  140861810
+    "ngay":  "2026-12-31",
+    "version":  "1.0.16",
+    "co":  140863691
 }
