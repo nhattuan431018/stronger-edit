@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.15. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.16. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -154,6 +154,8 @@ Viết theo bản 1.0.15. [Tải app bản mới nhất](https://github.com/nhat
 </ol>
 <img alt="Màn làm phụ đề với một file đang chờ" src="huong-dan/sub.png">
 <p>Máy có card NVIDIA thì chạy nhanh. Không có thì vẫn làm được nhưng chậm hơn nhiều. Video hơn một tiếng rưỡi mất khoảng 10 đến 12 phút với card NVIDIA RTX 3060.</p>
+<h3>Dấu nháy và chữ I</h3>
+<p>Phụ đề dùng sẵn dấu nháy cong (That’s, don’t) nên đổi preset trong Premiere vẫn đúng dấu. Chữ I đứng riêng luôn viết hoa. File phụ đề làm từ bản cũ không tự đổi, muốn có thì làm lại.</p>
 <h3>Máy lag thì tạm ngưng</h3>
 <p>Đang làm phụ đề mà cần edit cho mượt thì bấm <b>Tạm ngưng</b>. Lúc nào rảnh bấm <b>Làm tiếp</b>, app chạy tiếp đúng chỗ đang dở.</p>
 <ul>
