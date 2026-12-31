@@ -2,18 +2,18 @@
 
 App Windows gồm bốn việc: tải video, chụp comment khán giả, cắt trong Premiere và làm phụ đề.
 
-## Phiên bản mới nhất: 1.0.16 (31/12/2026)
+## Phiên bản mới nhất: 1.0.17 (31/12/2026)
 
-**[Tải STRONGER EDIT 1.0.16 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
+**[Tải STRONGER EDIT 1.0.17 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
 
 **[Đọc hướng dẫn sử dụng](HUONG_DAN.md)**
 
 Có gì mới:
 
-- **Dấu nháy trong phụ đề.** Mọi dấu nháy thẳng giờ là dấu cong (That’s, don’t, we’re), đổi preset trong Premiere vẫn đúng dấu.
-- **Chữ I.** Chữ I đứng riêng luôn viết hoa, gồm cả I’m, I’ll, I’ve, I’d.
-- **Từ bị tách đôi.** ma’am, y’all, o’clock giờ liền một từ, không bị cắt sang hai dòng phụ đề.
-- File phụ đề đã làm từ bản cũ giữ nguyên, muốn có dấu mới thì làm lại.
+- **Video chỉ ra 360 hoặc 480.** Khi YouTube đưa bản dưới 720, app tự hỏi lại bằng cách khác rồi lấy bản nét nhất. Vẫn thấp thì hiện cảnh báo và ghi lý do vào file nhat-ky-tai.txt trong %APPDATA%\Recorded.
+- **Video dọc.** Shorts và TikTok chọn 1080p thì ra đúng 1080x1920.
+- **Độ phân giải.** Tải xong, dòng video ghi luôn độ phân giải.
+- **Đã lỡ tải bản thấp:** xóa file cũ trong thư mục source rồi tải lại, vì còn file cũ thì app coi như đã tải xong.
 
 [Xem thay đổi của mọi phiên bản](https://github.com/nhattuan431018/stronger-edit/releases)
 
