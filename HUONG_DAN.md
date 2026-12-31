@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.16. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.17. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -172,6 +172,7 @@ Viết theo bản 1.0.16. [Tải app bản mới nhất](https://github.com/nhat
 <tr><th>Hiện tượng</th><th>Cách xử lý</th></tr>
 <tr><td>Không đọc được doc</td><td>Kiểm tra doc đã để ai có link cũng xem được chưa.</td></tr>
 <tr><td>Tải video bị lỗi</td><td>Vào Cài đặt, bấm <b>Cập nhật</b> ở mục Bộ tải yt-dlp rồi thử lại. Nếu báo YouTube đòi đăng nhập thì làm theo mục <a href="#yt">Đăng nhập YouTube</a>.</td></tr>
+<tr><td>Video tải về chỉ có 360p hoặc 480p</td><td>Cập nhật app, xóa file cũ trong thư mục <code>source</code> rồi tải lại, vì còn file cũ thì app coi như đã tải xong. Vẫn thấp thì mở <code>%APPDATA%\Recorded</code>, gửi file <code>nhat-ky-tai.txt</code> cho người làm app. File đó không chứa mật khẩu. Video gốc trên YouTube chỉ có bản thấp thì không tải nét hơn được.</td></tr>
 <tr><td>Không thấy STRONGER EDIT trong menu Extensions</td><td>Tắt hẳn Premiere rồi mở lại. Vẫn không thấy thì vào Cắt Premiere, bấm <b>Cài lại</b>.</td></tr>
 <tr><td>Nút Gửi sang Premiere bị mờ</td><td>Trong Premiere phải đang mở project và mở bảng STRONGER EDIT.</td></tr>
 <tr><td>Làm phụ đề xong mà không thấy thông báo</td><td>Tắt chế độ <b>Do not disturb</b> của Windows. Rồi vào Settings > System > Notifications, bật STRONGER EDIT.</td></tr>
