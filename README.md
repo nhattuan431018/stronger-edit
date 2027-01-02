@@ -2,19 +2,16 @@
 
 App Windows gồm bốn việc: tải video, chụp comment khán giả, cắt trong Premiere và làm phụ đề.
 
-## Phiên bản mới nhất: 1.0.18 (02/01/2027)
+## Phiên bản mới nhất: 1.0.19 (02/01/2027)
 
-**[Tải STRONGER EDIT 1.0.18 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
+**[Tải STRONGER EDIT 1.0.19 (zip, có hướng dẫn)](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)**
 
 **[Đọc hướng dẫn sử dụng](HUONG_DAN.md)**
 
 Có gì mới:
 
-- **Khung quanh comment.** Trong màn Chụp comment bấm **Đổi khung**. Có 15 mẫu: viền màu, viền đôi, nét đứt, đèn neon, thanh tiêu đề, hồ sơ vụ án, băng cảnh báo, đèn cảnh sát, góc máy quay, bong bóng chat và các mẫu khác. Khung tự co theo comment ngắn hay dài.
-- **Chọn màu.** Kéo trên bảng màu, hoặc gõ thẳng mã màu, ví dụ #F7C948. Chỉnh được độ dày viền, bo góc, khoảng trống quanh chữ, bóng đổ và nền trắng hoặc tối.
-- **Đổi khung không phải chụp lại.** Ảnh đang có đổi theo luôn, kể cả ảnh chụp từ bản cũ. Chỉ khi đổi nền trắng sang tối hoặc ngược lại thì app mới phải chụp lại, và app hỏi trước.
-- **Sửa lỗi chụp trùng.** Comment nhiều dòng trong doc trước đây bị tách ra rồi chụp thành nhiều ảnh giống nhau, giờ chỉ ra một ảnh.
-- **Nút Đọc lại doc, chụp lại.** Doc vừa sửa thì app đọc lại nội dung mới nhất rồi chụp lại hết. Ảnh của dòng đã bỏ khỏi doc không còn lẫn vào.
+- **Mở app không lên.** Có lúc đóng cửa sổ rồi mà app vẫn chạy ngầm, nên bấm mở lại không thấy gì. Giờ đóng app là thoát hẳn. Lúc mở mà gặp bản cũ bị kẹt thì app tự tắt nó rồi mở như thường.
+- **Máy đang bị kẹt ở bản cũ:** mở Task Manager, chọn StrongerEdit.exe, bấm End task, rồi mở lại app và bấm Cập nhật.
 
 [Xem thay đổi của mọi phiên bản](https://github.com/nhattuan431018/stronger-edit/releases)
 
