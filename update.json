@@ -1,9 +1,10 @@
 {
     "moi":  [
-                "**Mở app không lên.** Có lúc đóng cửa sổ rồi mà app vẫn chạy ngầm, nên bấm mở lại không thấy gì. Giờ đóng app là thoát hẳn. Lúc mở mà gặp bản cũ bị kẹt thì app tự tắt nó rồi mở như thường.",
-                "**Máy đang bị kẹt ở bản cũ:** mở Task Manager, chọn StrongerEdit.exe, bấm End task, rồi mở lại app và bấm Cập nhật."
+                "**Nối nhiều file voice dài.** Bài bị chia thành 3.1-1, 3.1-2, 3.1-3 thì bỏ hết vào thư mục voice. Vào Cắt Premiere, app hiện danh sách theo thứ tự, bấm Nối rồi cắt theo kịch bản là ra mỗi câu một file. File gốc giữ nguyên.",
+                "**Chọn tay nhiều file.** Bấm Chọn file voice rồi giữ Ctrl để chọn, app tự xếp theo số trong tên.",
+                "Voice chỉ có một file dài vẫn dùng như cũ."
             ],
     "ngay":  "2027-01-02",
-    "version":  "1.0.19",
-    "co":  141004289
+    "version":  "1.0.20",
+    "co":  141009167
 }
