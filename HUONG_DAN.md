@@ -1,6 +1,6 @@
 # Hướng dẫn STRONGER EDIT
 
-Viết theo bản 1.0.19. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
+Viết theo bản 1.0.20. [Tải app bản mới nhất](https://github.com/nhattuan431018/stronger-edit/releases/latest/download/StrongerEdit.zip)
 
 <ul>
 <li><a href="#cai">Cài đặt</a></li>
@@ -120,10 +120,10 @@ Viết theo bản 1.0.19. [Tải app bản mới nhất](https://github.com/nhat
 <li>Trong Premiere, mở mục <b>Câu nào có voice</b> để xem lại. Sai câu nào thì chọn lại <b>có voice</b>, <b>không có voice</b> hoặc <b>chung câu trên</b>.</li>
 </ul>
 </blockquote>
-<h3>Voice chỉ có một file dài cho cả bài</h3>
+<h3>Voice là một file dài, hoặc vài file dài</h3>
 <ol>
-<li>Bỏ file đó vào thư mục của ngày hoặc thư mục voice, tên gì cũng được.</li>
-<li>Vào <b>Cắt Premiere</b>, bấm <b>Cắt theo kịch bản</b>. App không tự thấy file thì bấm <b>Chọn file voice</b>.</li>
+<li>Bỏ file đó vào thư mục của ngày hoặc thư mục voice, tên gì cũng được. Bài bị chia thành vài file thì đánh số ở cuối tên, như <code>3.1-1</code>, <code>3.1-2</code>, <code>3.1-3</code>. App tự nối đúng thứ tự thành một bài rồi mới cắt.</li>
+<li>Vào <b>Cắt Premiere</b>, bấm <b>Cắt theo kịch bản</b>, nhiều file thì nút ghi <b>Nối rồi cắt theo kịch bản</b>. App không tự thấy file thì bấm <b>Chọn file voice</b>, giữ Ctrl để chọn nhiều file.</li>
 <li>App nghe cả file, dò từng câu trong doc rồi cắt vào thư mục <code>voice đã cắt</code>, mỗi câu một file. File gốc giữ nguyên.</li>
 <li>Xem kết quả: câu nào trong doc không thấy đọc, chỗ nào đọc mà doc không có, voice nào nên nghe lại. Bấm ▶ để nghe thử ngay trong app.</li>
 <li><b>Nghỉ giữa hai câu:</b> nhập số tùy ý, tính theo giây hoặc mili giây. Quãng nghỉ được lấp sẵn vào cuối từng file, nên các voice nằm sát nhau trên timeline mà nghe vẫn có chỗ nghỉ. Cắt xong muốn đổi thì sửa số rồi bấm <b>Áp dụng</b>, app không phải nghe lại.</li>
